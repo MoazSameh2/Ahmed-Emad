@@ -30,7 +30,7 @@ const BG_VOLUME = 0.25; // من 0 لـ 1 (الأيفون بيتجاهل الرق
 // الأغاني اللي بتظهر في الصفحة (كل أغنية سطر)
 // عاوز تضيف أغنية؟ انسخ سطر وغيّر الاسم والمغني ومسار الملف (الملف في فولدر audio)
 const songs = [
-  { title: "Mesh Habibi Bas🥹", artist: "Angham", src: "audio/song.mp3", note:"" },
+  { title: "Mesh Habibi Bas🥹", artist: "Angham", src: "audio/song.mp3", note:"الاغنيه دي عارف انك بتحبيها اوي علشان بتفكرك بينا فا حبيت اعرفك أن عارف بتحبي ايه" },
   { title: "Ana Mn Gherak", artist: "Bahaa Sultan", src: "audio/song2.mp3", note:"عايز اقولك ان الاغنيه دي بتشبهك اوي بجد وبحبها بحس أن بهاء بيغنيلك انتي مخصوص مش لحد" },
 ];
 
